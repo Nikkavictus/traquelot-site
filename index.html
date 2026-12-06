@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traquelot — les liquidations qui vous concernent, triées pour vous</title>
+<meta name="description" content="Alertes email sur les liquidations judiciaires, triées par département, métier et mots-clés, avec le liquidateur à contacter. 30 jours offerts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E8A7B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#EEF0EA}
+*{box-sizing:border-box}
+a{color:#223531;text-decoration:none}
+.lnk{border-bottom:1.5px solid #CDD4CC;padding-bottom:1px}
+.lnk:hover{border-bottom-color:#0E8A7B}
+.btnP{background:#223531;color:#EEF0EA;text-decoration:none;border:0;cursor:pointer}
+.btnP:hover{background:#0E8A7B}
+.btnG{background:transparent;color:#223531;border:1.5px solid #223531;text-decoration:none}
+.btnG:hover{border-color:#0E8A7B;color:#0B6E62}
+.fld{background:#F6F7F3;border:1px solid #CDD4CC;color:#223531;font:inherit;padding:12px 14px;width:100%;border-radius:8px}
+.fld:focus{outline:2px solid #0E8A7B;outline-offset:2px;border-color:#0E8A7B}
+.mono{font-family:'Spline Sans Mono',monospace}
+.tile{aspect-ratio:1;border:1.5px solid #CDD4CC;border-radius:9px;display:flex;align-items:center;justify-content:center;background:#F6F7F3;position:relative}
+
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #0E8A7B;outline-offset:3px}
+select.fld{appearance:auto}
+button:disabled{opacity:.7;cursor:wait}
+</style>
+</head>
+<body>
+<div style="font-family:'Hanken Grotesk',sans-serif;color:#223531;max-width:1200px;margin:0 auto;padding:0 28px">
+
+<!-- top -->
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;padding:20px 0">
+<div style="display:flex;align-items:center;gap:11px">
+<span style="width:22px;height:22px;background:#0E8A7B;border-radius:6px;display:inline-block"></span>
+<span style="font-family:'Bricolage Grotesque';font-weight:700;font-size:19px">Traquelot</span>
+</div>
+<nav style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;font-size:15px">
+<a class="lnk" href="#carte">La carte</a>
+<a class="lnk" href="#fonctionnement">Fonctionnement</a>
+<a class="lnk" href="#abonnement">Abonnement</a>
+<a class="btnP" href="#inscription" style="padding:10px 18px;border-radius:8px;font-weight:600">Essai gratuit</a>
+</nav>
+</div>
+
+<!-- hero -->
+<section style="display:flex;flex-wrap:wrap;gap:52px;padding:46px 0 54px;align-items:center">
+<div style="flex:1 1 420px;min-width:0">
+<h1 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(40px,5.6vw,70px);line-height:1.0;letter-spacing:-.02em;margin:0">Choisissez vos zones, on guette les faillites.</h1>
+<p style="font-size:clamp(17px,1.9vw,20px);line-height:1.55;color:#4C5C57;max-width:30em;margin:24px 0 0">Vous choisissez vos départements, vos métiers et ce que vous cherchez. On vous signale les liquidations qui comptent pour vous, classées par intérêt — avec le liquidateur à appeler.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:32px">
+<a class="btnP" href="#inscription" style="font-weight:700;font-size:16px;padding:16px 26px;border-radius:9px">Commencer l'essai — 30 jours</a>
+<a class="btnG" href="#carte" style="font-size:16px;padding:14px 22px;border-radius:9px;font-weight:600">Voir la carte</a>
+</div>
+<div class="mono" style="font-size:12.5px;color:#5E6E68;margin-top:18px">Sans carte bancaire · Sans engagement</div>
+</div>
+
+<!-- grille départements -->
+<div id="carte" style="flex:1 1 360px;min-width:0">
+<div style="background:#F6F7F3;border:1px solid #D8DDD5;border-radius:16px;padding:22px">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+<span class="mono" style="font-size:12px;color:#5E6E68">VOTRE ZONE DE VEILLE</span>
+<span class="mono" style="font-size:12px;color:#0B6E62">3 dép. · 2 nouv.</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:9px">
+<div class="tile" style="background:#0E8A7B;border-color:#0E8A7B"><span class="mono" style="font-size:15px;color:#F6F7F3">69</span><span style="position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:#F6F7F3"></span></div>
+<div class="tile"><span class="mono" style="font-size:15px">01</span></div>
+<div class="tile" style="background:#0E8A7B;border-color:#0E8A7B"><span class="mono" style="font-size:15px;color:#F6F7F3">42</span><span style="position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:#F6F7F3"></span></div>
+<div class="tile"><span class="mono" style="font-size:15px">38</span></div>
+<div class="tile"><span class="mono" style="font-size:15px">73</span></div>
+<div class="tile"><span class="mono" style="font-size:15px">74</span></div>
+<div class="tile"><span class="mono" style="font-size:15px">07</span></div>
+<div class="tile"><span class="mono" style="font-size:15px">26</span></div>
+<div class="tile" style="background:#0E8A7B;border-color:#0E8A7B"><span class="mono" style="font-size:15px;color:#F6F7F3">03</span></div>
+<div class="tile"><span class="mono" style="font-size:15px">15</span></div>
+<div class="tile"><span class="mono" style="font-size:15px">43</span></div>
+<div class="tile"><span class="mono" style="font-size:15px">63</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:12.5px;color:#5E6E68">
+<span style="display:flex;align-items:center;gap:7px"><span style="width:12px;height:12px;border-radius:4px;background:#0E8A7B;display:inline-block"></span> Vos départements</span>
+<span style="display:flex;align-items:center;gap:7px"><span style="width:8px;height:8px;border-radius:50%;background:#223531;display:inline-block"></span> Nouvelle liquidation</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- différenciation -->
+<section style="padding:48px 0 44px">
+<h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(30px,4.2vw,50px);line-height:1.02;letter-spacing:-.02em;margin:0;max-width:15em">Le BODACC est gratuit. Le trier, non.</h2>
+<p style="font-size:17px;line-height:1.6;color:#4C5C57;max-width:40em;margin:16px 0 36px">Tout le monde peut lire les annonces. Mais elles arrivent en vrac, mélangées, sans dire ce qui vous concerne. On fait le tri.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 280px;background:#F6F7F3;border:1px solid #D8DDD5;border-radius:14px;padding:26px"><div class="mono" style="font-size:12.5px;color:#0B6E62">TRI PAR MÉTIER</div><div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:20px;margin:10px 0 6px">Votre secteur, pas tout le reste</div><p style="color:#5E6E68;font-size:15px;line-height:1.6;margin:0">L'alerte officielle ignore les métiers. On retrouve l'activité de chaque entreprise, et vos mots-clés (« chambre froide », « mini-pelle ») font remonter ce qui vous intéresse.</p></div>
+<div style="flex:1 1 280px;background:#F6F7F3;border:1px solid #D8DDD5;border-radius:14px;padding:26px"><div class="mono" style="font-size:12.5px;color:#0B6E62">UN SEUL ENVOI</div><div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:20px;margin:10px 0 6px">Fini les quatre onglets</div><p style="color:#5E6E68;font-size:15px;line-height:1.6;margin:0">BODACC, Actify, Interenchères, Pappers : on réunit ce qui est dispersé en un email lu en deux minutes.</p></div>
+<div style="flex:1 1 280px;background:#F6F7F3;border:1px solid #D8DDD5;border-radius:14px;padding:26px"><div class="mono" style="font-size:12.5px;color:#0B6E62">DE QUOI DÉCIDER</div><div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:20px;margin:10px 0 6px">La taille avant le déplacement</div><p style="color:#5E6E68;font-size:15px;line-height:1.6;margin:0">Nombre de salariés et coordonnées du liquidateur : de quoi savoir si l'affaire vaut un appel, dès l'email.</p></div>
+</div>
+</section>
+
+<!-- fonctionnement -->
+<section id="fonctionnement" style="padding:40px 0 52px">
+<div style="display:flex;flex-wrap:wrap;gap:0;border-top:1px solid #CDD4CC">
+<div style="flex:1 1 280px;min-width:0;padding:28px 28px 28px 0;border-bottom:1px solid #CDD4CC">
+<div class="mono" style="font-size:22px;color:#0E8A7B">1</div>
+<div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:21px;margin:10px 0 6px">Vous cochez vos zones</div>
+<p style="color:#5E6E68;font-size:15px;line-height:1.6;margin:0">Départements, métiers, mots-clés. On les change quand vous voulez.</p>
+</div>
+<div style="flex:1 1 280px;min-width:0;padding:28px;border-bottom:1px solid #CDD4CC">
+<div class="mono" style="font-size:22px;color:#0E8A7B">2</div>
+<div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:21px;margin:10px 0 6px">On surveille le terrain</div>
+<p style="color:#5E6E68;font-size:15px;line-height:1.6;margin:0">Un email court, chaque matin ou chaque lundi, avec les meilleures affaires en tête. Rien de neuf ? Rien dans la boîte.</p>
+</div>
+<div style="flex:1 1 280px;min-width:0;padding:28px 0 28px 28px;border-bottom:1px solid #CDD4CC">
+<div class="mono" style="font-size:22px;color:#0E8A7B">3</div>
+<div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:21px;margin:10px 0 6px">Vous appelez le liquidateur</div>
+<p style="color:#5E6E68;font-size:15px;line-height:1.6;margin:0">Le matériel part souvent de gré à gré avant les enchères. Le premier à appeler gagne.</p>
+</div>
+</div>
+</section>
+
+<!-- pour qui -->
+<section style="padding:16px 0 52px">
+<h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.02em;margin:0 0 22px">Au bon moment pour</h2>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<span style="border:1.5px solid #CDD4CC;border-radius:999px;padding:11px 18px;font-size:14.5px;background:#F6F7F3">Matériel de cuisine pro</span>
+<span style="border:1.5px solid #CDD4CC;border-radius:999px;padding:11px 18px;font-size:14.5px;background:#F6F7F3">Engins &amp; outillage BTP</span>
+<span style="border:1.5px solid #CDD4CC;border-radius:999px;padding:11px 18px;font-size:14.5px;background:#F6F7F3">Équipement auto &amp; garages</span>
+<span style="border:1.5px solid #CDD4CC;border-radius:999px;padding:11px 18px;font-size:14.5px;background:#F6F7F3">Déstockeurs &amp; marchands de lots</span>
+<span style="border:1.5px solid #CDD4CC;border-radius:999px;padding:11px 18px;font-size:14.5px;background:#F6F7F3">Brocanteurs pro</span>
+<span style="border:1.5px solid #CDD4CC;border-radius:999px;padding:11px 18px;font-size:14.5px;background:#F6F7F3">Repreneurs de fonds</span>
+</div>
+</section>
+
+<!-- abonnement -->
+<section id="abonnement" style="padding:16px 0 52px">
+<h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;margin:0">Abonnement</h2>
+<p style="font-size:16px;color:#5E6E68;margin:12px 0 30px">30 jours offerts sur toutes les formules. Prix HT par mois.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 240px;min-width:0;background:#F6F7F3;border:1px solid #D8DDD5;border-radius:16px;padding:30px 26px">
+<div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:20px">Local</div>
+<div style="margin:12px 0"><span style="font-family:'Bricolage Grotesque';font-weight:800;font-size:46px">5&#8201;€</span></div>
+<p style="color:#5E6E68;font-size:14.5px;line-height:1.6;margin:0">Jusqu'à 3 départements. 1 secteur.</p>
+</div>
+<div style="flex:1 1 240px;min-width:0;background:#F6F7F3;border:2px solid #0E8A7B;border-radius:16px;padding:30px 26px;position:relative">
+<div class="mono" style="position:absolute;top:14px;right:16px;font-size:11px;color:#0B6E62">LE PLUS PRIS</div>
+<div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:20px">Régional</div>
+<div style="margin:12px 0"><span style="font-family:'Bricolage Grotesque';font-weight:800;font-size:46px;color:#0B6E62">13&#8201;€</span></div>
+<p style="color:#5E6E68;font-size:14.5px;line-height:1.6;margin:0">Jusqu'à 10 départements. 3 secteurs.</p>
+</div>
+<div style="flex:1 1 240px;min-width:0;background:#F6F7F3;border:1px solid #D8DDD5;border-radius:16px;padding:30px 26px">
+<div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:20px">National</div>
+<div style="margin:12px 0"><span style="font-family:'Bricolage Grotesque';font-weight:800;font-size:46px">20&#8201;€</span></div>
+<p style="color:#5E6E68;font-size:14.5px;line-height:1.6;margin:0">Toute la France. Tous les secteurs.</p>
+</div>
+</div>
+</section>
+
+<!-- inscription -->
+<section id="inscription" style="background:#223531;color:#EEF0EA;border-radius:20px;margin:16px 0 58px;padding:clamp(28px,4vw,46px)">
+<div style="display:flex;flex-wrap:wrap;gap:44px">
+<div style="flex:1 1 300px;min-width:0">
+<div class="mono" style="font-size:12.5px;color:#6FD0C2">ESSAI GRATUIT</div>
+<h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(28px,3.6vw,42px);line-height:1.04;letter-spacing:-.02em;margin:12px 0 0">Votre première veille démarre demain matin</h2>
+<p style="color:#B4C2BD;font-size:15.5px;line-height:1.6;margin:16px 0 0">30 jours offerts, sans carte bancaire. Vos critères restent modifiables quand vous voulez.</p>
+</div>
+<form id="form-inscription" novalidate style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<label style="display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600"><span>Email professionnel</span><input class="fld" name="email" type="email" required autocomplete="email" placeholder="vous@entreprise.fr"></label>
+<label style="display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600"><span>Départements</span><input class="fld" name="departements" type="text" required placeholder="69, 42, 01  ou  Toute la France"></label>
+<fieldset style="border:0;padding:0;margin:0"><legend style="font-size:14px;font-weight:600;margin-bottom:12px">Secteurs</legend>
+<div style="display:flex;flex-wrap:wrap;gap:10px 20px;font-size:14.5px">
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="secteur" value="restauration"> Restauration</label>
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="secteur" value="boulangerie"> Boulangerie</label>
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="secteur" value="BTP"> BTP</label>
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="secteur" value="garage"> Garages</label>
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="secteur" value="commerce"> Commerce</label>
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="secteur" value="industrie"> Industrie</label>
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="secteur" value="tous"> Tous</label>
+</div></fieldset>
+<label style="display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600"><span>Ce que vous cherchez <span style="font-weight:400;color:#B4C2BD">(facultatif)</span></span><input class="fld" name="mots" type="text" placeholder="chambre froide, four à pizza, mini-pelle"></label>
+<label style="display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600"><span>Fréquence des alertes</span>
+<select class="fld" name="frequence"><option value="quotidien">Chaque matin</option><option value="hebdomadaire">Chaque lundi</option><option value="immédiat">Dès qu'une affaire correspond à mes mots-clés</option></select></label>
+<label style="display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5;color:#B4C2BD"><input type="checkbox" name="accord" required style="margin-top:3px"> <span>J'accepte de recevoir les alertes Traquelot à cette adresse. Mes données servent uniquement à ces envois (<a href="mentions-legales.html#donnees" style="color:#6FD0C2;text-decoration:underline">en savoir plus</a>). Désinscription à tout moment.</span></label>
+<button class="btnP" type="submit" style="font-weight:700;font-size:16px;padding:16px;border-radius:10px;align-self:flex-start;background:#0E8A7B">Lancer ma veille</button>
+<p id="form-message" role="status" aria-live="polite" style="margin:0;font-size:15px;line-height:1.5;min-height:1.5em"></p>
+</form>
+</div>
+</section>
+
+<!-- faq -->
+<section style="padding:8px 0 54px;max-width:760px">
+<h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.02em;margin:0 0 20px">Questions fréquentes</h2>
+<div style="border-top:1px solid #CDD4CC">
+<div style="padding:22px 0;border-bottom:1px solid #CDD4CC"><div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:19px">D'où viennent les informations ?</div><p style="color:#5E6E68;font-size:15.5px;line-height:1.65;margin:8px 0 0">Du BODACC, le bulletin officiel où chaque liquidation doit être publiée. Données publiques, triées et complétées pour vous.</p></div>
+<div style="padding:22px 0;border-bottom:1px solid #CDD4CC"><div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:19px">Qu'est-ce que je peux racheter ?</div><p style="color:#5E6E68;font-size:15.5px;line-height:1.65;margin:8px 0 0">Matériel, machines, véhicules, stocks, mobilier, parfois le fonds entier. Vente aux enchères ou de gré à gré, sous le contrôle du liquidateur.</p></div>
+<div style="padding:22px 0;border-bottom:1px solid #CDD4CC"><div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:19px">Je peux changer mes critères ?</div><p style="color:#5E6E68;font-size:15.5px;line-height:1.65;margin:8px 0 0">Oui, à tout moment : départements, secteurs, mots-clés ou fréquence. Il suffit de répondre à un email d'alerte.</p></div>
+<div style="padding:22px 0;border-bottom:1px solid #CDD4CC"><div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:19px">Comment résilier ?</div><p style="color:#5E6E68;font-size:15.5px;line-height:1.65;margin:8px 0 0">Un email à contact@traquelot.fr suffit. Sans engagement, sans frais.</p></div>
+</div>
+</section>
+
+<!-- footer -->
+<footer style="border-top:1px solid #CDD4CC;padding:24px 0 48px;font-size:13px;color:#5E6E68;line-height:1.9">
+<div style="font-family:'Bricolage Grotesque';font-weight:700;font-size:15px;color:#223531">Traquelot</div>
+<div>Données : BODACC (DILA), Licence Ouverte. Informations reprises telles que publiées ; à vérifier auprès du liquidateur.</div>
+<div><a class="lnk" href="mentions-legales.html">Mentions légales et données personnelles</a> &nbsp; <a class="lnk" href="mailto:contact@traquelot.fr">contact@traquelot.fr</a></div>
+</footer>
+
+</div>
+<script>
+/* ── Réglages du formulaire ─────────────────────────────────────────────
+   Remplir avec le lien et les numéros « entry.xxx » du formulaire Google.
+   Tant que FORM_URL est vide, l'inscription ouvre un email prérempli.   */
+const FORMULAIRE = {
+  FORM_URL: "",            // ex. https://docs.google.com/forms/d/e/XXXX/formResponse
+  email: "", departements: "", secteurs: "", mots: "", frequence: ""   // ex. "entry.123456789"
+};
+
+const form = document.getElementById("form-inscription");
+const msg = document.getElementById("form-message");
+form.addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const d = new FormData(form);
+  const email = (d.get("email") || "").trim();
+  const deps = (d.get("departements") || "").trim();
+  const secteurs = d.getAll("secteur").join(", ") || "tous";
+  const mots = (d.get("mots") || "").trim();
+  const frequence = d.get("frequence") || "quotidien";
+  msg.style.color = "#F4C7A1";
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent = "Indiquez une adresse email valide."; return; }
+  if (!deps) { msg.textContent = "Indiquez au moins un département, ou « Toute la France »."; return; }
+  if (!d.get("accord")) { msg.textContent = "Cochez la case d'accord pour recevoir les alertes."; return; }
+
+  if (!FORMULAIRE.FORM_URL) {
+    const corps = `Email : ${email}\nDépartements : ${deps}\nSecteurs : ${secteurs}\nMots-clés : ${mots}\nFréquence : ${frequence}`;
+    window.location.href = "mailto:contact@traquelot.fr?subject=" + encodeURIComponent("Inscription Traquelot")
+      + "&body=" + encodeURIComponent(corps);
+    return;
+  }
+  const envoi = new URLSearchParams();
+  envoi.append(FORMULAIRE.email, email);
+  envoi.append(FORMULAIRE.departements, deps);
+  envoi.append(FORMULAIRE.secteurs, secteurs);
+  envoi.append(FORMULAIRE.mots, mots);
+  envoi.append(FORMULAIRE.frequence, frequence);
+  const bouton = form.querySelector("button");
+  bouton.disabled = true; bouton.textContent = "Envoi…";
+  try {
+    await fetch(FORMULAIRE.FORM_URL, { method: "POST", mode: "no-cors", body: envoi });
+    form.reset();
+    msg.style.color = "#6FD0C2";
+    msg.textContent = "C'est noté. Votre veille démarre au prochain passage, et votre premier email arrivera dès qu'une liquidation correspond.";
+  } catch (e) {
+    msg.textContent = "L'envoi n'a pas fonctionné. Réessayez, ou écrivez-nous à contact@traquelot.fr.";
+  } finally {
+    bouton.disabled = false; bouton.textContent = "Lancer ma veille";
+  }
+});
+</script>
+</body>
+</html>
